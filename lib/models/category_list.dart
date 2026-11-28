@@ -2,6 +2,7 @@
 ///
 /// This file provides centralized access to all predefined categories and
 /// validates that the category list meets specification requirements.
+library;
 
 export 'category.dart';
 export 'expense_category.dart';

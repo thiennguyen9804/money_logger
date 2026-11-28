@@ -27,19 +27,21 @@ class DestinationView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context)!;
-    if (destination.keyName == 'dashboard')
+    if (destination.keyName == 'dashboard') {
       return DashboardScreen(
         viewState: viewState,
         dashboardSession: dashboardSession,
         onDestinationSelected: onDestinationSelected,
         onBalanceVisibilityChanged: onBalanceVisibilityChanged,
       );
-    if (destination.keyName == 'transactions')
+    }
+    if (destination.keyName == 'transactions') {
       return TransactionsScreen(
         viewState: viewState,
         dashboardSession: dashboardSession,
         onBalanceVisibilityChanged: onBalanceVisibilityChanged,
       );
+    }
     return Scaffold(
       appBar: AppBar(title: Text(destination.label(l))),
       body: ListView(

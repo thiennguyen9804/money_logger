@@ -18,8 +18,9 @@ class LocaleControls extends StatelessWidget {
         trailing: DropdownButton<Locale>(
           value: locale,
           onChanged: (value) {
-            if (value != null)
+            if (value != null) {
               context.read<LocaleBloc>().add(LocaleSelectionChanged(value));
+            }
           },
           items: [
             DropdownMenuItem(

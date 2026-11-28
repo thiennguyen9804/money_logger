@@ -7,6 +7,7 @@
 /// - All 18 Expense categories
 /// - All 6 Income categories
 /// - Category lists grouped by type
+library;
 
 export 'category_list.dart';
 

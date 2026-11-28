@@ -7,10 +7,9 @@ import 'locale_state.dart';
 
 class LocaleBloc extends Bloc<LocaleEvent, LocaleState> {
   LocaleBloc({
-    required LocalePreferenceStore preferenceStore,
+    required this._preferenceStore,
     required Locale deviceLocale,
-  }) : _preferenceStore = preferenceStore,
-       super(
+  }) : super(
          LocaleState(
            locale: LocalePreferenceStore.localeFromDevice(deviceLocale),
          ),
